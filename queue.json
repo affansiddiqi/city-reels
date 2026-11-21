@@ -6273,9 +6273,12 @@
     "video": "videos/rf2-profile-10.mp4",
     "scheduled_at": "2026-11-11 11:09",
     "status": "approved",
-    "result": null,
-    "post_id": null,
-    "posted_at_utc": null,
-    "error": null
+    "result": "posted",
+    "post_id": "18196799023399675",
+    "posted_at_utc": "2026-11-21 21:31:04",
+    "error": null,
+    "attempts": 1,
+    "trial_reel": false,
+    "video_deleted": true
   }
 ]
