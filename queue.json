@@ -6287,10 +6287,13 @@
     "video": "videos/lhr-wars-01.mp4",
     "scheduled_at": "2026-12-05 18:08",
     "status": "approved",
-    "result": null,
-    "post_id": null,
-    "posted_at_utc": null,
-    "error": null
+    "result": "posted",
+    "post_id": "18130330705928924",
+    "posted_at_utc": "2026-12-05 13:41:00",
+    "error": null,
+    "attempts": 1,
+    "trial_reel": false,
+    "video_deleted": true
   },
   {
     "id": "khi-wars-01",
