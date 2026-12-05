@@ -267,7 +267,8 @@ Every strong reel in this format is the same shape:
    a phrase, a price, an institution. Generic beats get scrolled.
 3. **At least one tell that stings.** Affectionate, not cruel. It's the one
    people screenshot.
-4. **A closing "sealed deal" line** — the most extreme version of the tell.
+4. **A closing line** — the most extreme version of the tell. Use the series
+   ladder below, never "sealed deal".
 
 Never fewer than six specific proper nouns per reel. That's the difference
 between "relatable" and "how do you know my life."
@@ -324,7 +325,15 @@ actually assembled is Pakistani.
    they *hear* someone they recognise, not when they read a description.
 3. **Named real places, densely.** Centaurus, Kohsar, F-7/2, Tayyabs, Khadda
    Market, Ravi in Satwa. Six-plus proper nouns minimum.
-4. **Escalate:** getting warmer → extremely warm → "It's a sealed deal if…"
+4. **Escalate with a ladder that sounds Pakistani.** The old "getting warmer →
+   extremely warm → sealed deal" ladder is retired (Dec 2026): nobody talks like
+   that. Pick one ladder per series so the feed does not repeat itself:
+   - Rishta (spouse, shaadi): "Ammi would approve." → "Call the rishta aunty."
+     → "Rishta pakka if…"
+   - Detective (spotting a type): "Suspicious." → "Very suspicious." → "Case
+     closed if…"
+   - Gen Z: "Noted." → "Okay, we're cooking." → "Lock it in if…"
+   - Roman Urdu: "Hmm." → "Ab baat ban rahi hai." → "Bas, pakka if…"
 5. **Close on a named place or a specific behaviour**, never on an abstraction.
 6. **Keep it 320–560 characters.** The winner was 560. Shorter renders larger
    on screen and reads in one pass.
@@ -339,3 +348,30 @@ would say out loud, in quotes, in a place with a name.
 
 Pakistan first (Lahore, Karachi, Islamabad), then the diaspora hubs where the
 same audience lives (Dubai, London). Baku is written out and underperformed.
+
+---
+
+## Area Wars (started 5 Dec 2026)
+
+One area against another, in the same city. Built to make people defend their
+block in the comments, which is what pushes reach.
+
+**Two formats:**
+
+1. **Round N: X vs Y.** Open with an instruction ("Ask them where they live"),
+   then alternate quoted lines, `DHA: "…" Gulberg: "…"`, 6 to 8 lines, each one
+   naming a real place. End on one specific behaviour, never a verdict.
+   Caption asks them to pick a side.
+2. **How to Spot an X Kid.** Detective ladder: "Suspicious." → "Very
+   suspicious." → "Case closed if…". Caption asks them to tag someone.
+
+**Titles go on two lines:** the series on top, the matchup underneath.
+`Lahore Area Wars` / `Round 1: DHA vs Gulberg`.
+
+**The bank:** 100 scripts — Lahore 25, Karachi 25, Islamabad/Pindi 25, city vs
+city 10, Dubai 6, UK 5, Toronto 4. They sit in `content/on_hold/` so the hourly
+job does not auto-post them. Move a file up into `content/` to release it:
+`replenish.py` then renders it and posts one every 4 hours.
+
+**Keep it affectionate.** Tease habits and landmarks ("your Foodpanda pin says
+Mehmoodabad"). Never ethnicity, sect or religion.
