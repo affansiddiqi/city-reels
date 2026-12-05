@@ -6301,10 +6301,13 @@
     "video": "videos/khi-wars-01.mp4",
     "scheduled_at": "2026-12-05 18:13",
     "status": "approved",
-    "result": null,
-    "post_id": null,
-    "posted_at_utc": null,
-    "error": null
+    "result": "posted",
+    "post_id": "18165976102438571",
+    "posted_at_utc": "2026-12-05 13:42:08",
+    "error": null,
+    "attempts": 1,
+    "trial_reel": false,
+    "video_deleted": true
   },
   {
     "id": "isb-wars-01",
